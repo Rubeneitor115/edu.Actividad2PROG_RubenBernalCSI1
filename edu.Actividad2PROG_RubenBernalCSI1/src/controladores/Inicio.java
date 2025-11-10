@@ -24,18 +24,18 @@ public class Inicio {
 		int anyoActual, nacimiento, edad;
 		Scanner sc = new Scanner(System.in);
 
-		//Solicito el año actual y lo guardo en su variable
-		System.out.println("Introduce el año actual: ");
-		anyoActual = sc.nextInt();
 		//Solicito el año de nacimiento y lo guardo en su variable
 		System.out.println("Introduce el año de tu nacimiento: ");
 		nacimiento = sc.nextInt();
+		//Solicito el año actual y lo guardo en su variable
+		System.out.println("Introduce el año actual: ");
+		anyoActual = sc.nextInt();
 		
 		//Calculo la edad
-		edad = anyoActual - nacimiento;
+		edad = (anyoActual - nacimiento) - 1;
 		
 		//Muestro la edad del usuario por pantalla
-		System.out.println("Tienes " + edad + " años de edad");
+		System.out.println("Tienes " + edad + " años");
 		
 	}
 
